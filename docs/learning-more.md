@@ -104,7 +104,7 @@ These are fully interoperable with qmamba, any such client can be used to manage
 
 That's the main topics covered.
 
-If you're looking for more fine grained control over a qmamba operation remember to use the [help facility](introduction.md#getting-help-with-the-apis) for that API to check if there is an option which may be applicable.
+If you're looking for more fine grained control over a qmamba operation remember to use the [help facility](overview.md#getting-help-with-the-apis) for that API to check if there is an option which may be applicable.
 
 Similarly the [function reference](reference.md) covers all operations, not just the frequently used ones.
 

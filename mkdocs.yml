@@ -3,7 +3,7 @@
 site_name: qmamba
 docs_dir: docs
 nav:
-  - Introduction: introduction.md
+  - Overview: overview.md
   - Concepts: concepts.md
   - Getting started: getting-started.md
   - Common usage patterns: common-usage-patterns.md
