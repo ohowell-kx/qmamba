@@ -14,7 +14,7 @@ q)arrow:use `kx.arrow
   [10] /root/qx/root/envs/arrow/q/mod/kx/arrow/init.q:2: clib:$[5<=.z.K;use`.clib;(`arrowkdb 2:(`kexport;1))[]]
 ```
 
-Are you setting `LD_LIBRARY_PATH` / `DYLD_LIBRARY_PATH` [as required when starting q](configuration-options.md#ld_library_path--dyld_library_path)?  Run `qmamba.showStartup[]` to display the message again.
+Are you setting `LD_LIBRARY_PATH` / `DYLD_LIBRARY_PATH` [as required when starting q](configuration-options.md#ld_library_path-dyld_library_path)?  Run `qmamba.showStartup[]` to display the message again.
 
 If the problem persists you may need to [reinitialise the base environment](reference.md#initialiseroot).  By using the latest conda versions of these base packages, it maximises their compatibility with other conda packages, including the kdb-x modules.
 

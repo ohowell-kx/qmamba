@@ -32,7 +32,7 @@ To start with you can focus on the most frequently used operations such as:
 
 For APIs such as [search](./reference.md#search) and [install](./reference.md#install), qmamba requires that all channels be explicitly specified using the `` `CHANNEL `` option.
 
-This is to help prevent the accidental use of the [Anaconda defaults channels](./troubleshooting.md#warning--libmamba-repoanacondacom-a-commercial-channel-hosted-by-anacondacom-is-used).
+This is to help prevent the accidental use of the [Anaconda defaults channels](./troubleshooting.md#warning-libmamba-repoanacondacom-a-commercial-channel-hosted-by-anacondacom-is-used).
 
 Currently, two channels are applicable when installing kdb-x modules:
 
