@@ -1,3 +1,11 @@
+---
+title: Troubleshoot qmamba
+description: Resolve common qmamba problems, such as library version conflicts and channel warnings
+last_updated: December 2026
+author: KX Systems, Inc., a subsidiary of KX Software Limited
+keywords: [KDB-X, kdbx, kdb-x, qmamba, package manager, troubleshooting]
+---
+
 # Troubleshooting
 
 

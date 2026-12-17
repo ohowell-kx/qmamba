@@ -1,3 +1,11 @@
+---
+title: Configuration options in qmamba
+description: Environment variables and settings that control how qmamba integrates with conda
+last_updated: December 2026
+author: KX Systems, Inc., a subsidiary of KX Software Limited
+keywords: [KDB-X, kdbx, kdb-x, qmamba, package manager, configuration, environment variables]
+---
+
 # Configuration options
 
 

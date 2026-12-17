@@ -1,4 +1,14 @@
+---
+title: Get started with qmamba
+description: Install and manage KDB-X packages from a q session with qmamba
+last_updated: December 2026
+author: KX Systems, Inc., a subsidiary of KX Software Limited
+keywords: [KDB-X, kdbx, kdb-x, qmamba, package manager, getting started]
+---
+
 # Getting started
+
+This page shows how to install qmamba, load it in a q session, and run the basic package commands.
 
 
 

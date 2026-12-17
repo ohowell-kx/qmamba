@@ -1,3 +1,11 @@
+---
+title: Micromamba with KDB-X modules
+description: Install KDB-X modules with the micromamba CLI as an alternative to qmamba
+last_updated: December 2026
+author: KX Systems, Inc., a subsidiary of KX Software Limited
+keywords: [KDB-X, kdbx, kdb-x, qmamba, package manager, micromamba]
+---
+
 # Micromamba
 
 `qmamba` offers functionality to install kdb-x modules from a q prompt. 

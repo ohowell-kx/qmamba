@@ -1,3 +1,11 @@
+---
+title: Use qmamba in an airgapped environment
+description: Clone conda packages and set up a local channel to install KDB-X modules without internet access
+last_updated: December 2026
+author: KX Systems, Inc., a subsidiary of KX Software Limited
+keywords: [KDB-X, kdbx, kdb-x, qmamba, package manager, airgapped, offline, local channel]
+---
+
 # Use in an airgapped environment
 
 

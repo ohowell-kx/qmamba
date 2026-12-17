@@ -1,6 +1,14 @@
-# Overview
+---
+title: qmamba package manager in KDB-X
+description: An overview of qmamba, the package manager for KDB-X, and when to use it
+last_updated: December 2026
+author: KX Systems, Inc., a subsidiary of KX Software Limited
+keywords: [KDB-X, kdbx, kdb-x, qmamba, package manager, package management, modules]
+---
 
+# qmamba package manager
 
+qmamba is the package manager for KDB-X. It installs KDB-X modules and their dependencies from inside a q session.
 
 ## Background
 

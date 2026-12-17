@@ -1,3 +1,11 @@
+---
+title: Learning more about qmamba
+description: Where to find the qmamba API details, usage guidance, and related documentation
+last_updated: December 2026
+author: KX Systems, Inc., a subsidiary of KX Software Limited
+keywords: [KDB-X, kdbx, kdb-x, qmamba, package manager, learning, API]
+---
+
 # Learning more
 
 
