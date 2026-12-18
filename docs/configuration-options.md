@@ -1,3 +1,11 @@
+---
+title: Configuration options in qmamba
+description: Environment variables and settings that control how qmamba integrates with conda
+last_updated: December 2026
+author: KX Systems, Inc., a subsidiary of KX Software Limited
+keywords: [KDB-X, kdbx, kdb-x, qmamba, package manager, configuration, environment variables]
+---
+
 # Configuration options
 
 
@@ -57,7 +65,7 @@ As part of the initialisation process which sets up the root prefix, qmamba inst
 
 However, if you are operating in an air-gapped environment and cannot access `conda-forge`, qmamba will be unable to install these packages resulting in an incomplete initialisation.
 
-In this scenario, if an [internal channel](using-qmamba-in-an-airgapped-environment.md) is available then that can be used to install the basic packages from instead of `conda-forge`.  This is specified by setting `$QMAMBA_INIT_CHANNEL` to the internal channel name (or URL):
+In this scenario, if an [internal channel](use-in-airgapped-environment.md) is available then that can be used to install the basic packages from instead of `conda-forge`.  This is specified by setting `$QMAMBA_INIT_CHANNEL` to the internal channel name (or URL):
 
 ```bash
 QMAMBA_INIT_CHANNEL=file:///opt/conda-channel /home/neal/qx/bin/q

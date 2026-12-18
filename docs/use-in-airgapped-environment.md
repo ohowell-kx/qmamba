@@ -1,3 +1,11 @@
+---
+title: Use qmamba in an airgapped environment
+description: Clone conda packages and set up a local channel to install KDB-X modules without internet access
+last_updated: December 2026
+author: KX Systems, Inc., a subsidiary of KX Software Limited
+keywords: [KDB-X, kdbx, kdb-x, qmamba, package manager, airgapped, offline, local channel]
+---
+
 # Use in an airgapped environment
 
 
@@ -21,7 +29,7 @@ In these cases, the existing processes can be employed to request that the requi
 
 ## Setting up a local channel
 
-Where an internal channel is not available one can be set to host the kdb-x modules (and their dependencies) by cloning the required conda packages.  An example [clone.sh](../conda-clone/clone.sh) script has been provided which demonstrates how this can be done. 
+Where an internal channel is not available one can be set to host the kdb-x modules (and their dependencies) by cloning the required conda packages.  An example [clone.sh](https://github.com/KxSystems/qmamba/blob/main/conda-clone/clone.sh) script has been provided which demonstrates how this can be done. 
 
 > [!IMPORTANT]
 > The `clone.sh` script currently only works on Linux.
@@ -115,7 +123,7 @@ Note that the cloned channel contains:
 
 ### Creating the root prefix
 
-On first use qmamba will create the root prefix (called [base](docs/concepts.md#baseenvironment)) and install some basic packages into it.  QMamba [can be configured](configuration-options.md#qmamba_init_channel) to install these basic packages from the cloned channel by setting `$QMAMBA_INIT_CHANNEL`:
+On first use qmamba will create the root prefix (called [base](concepts.md#base-environment)) and install some basic packages into it.  QMamba [can be configured](configuration-options.md#qmamba_init_channel) to install these basic packages from the cloned channel by setting `$QMAMBA_INIT_CHANNEL`:
 
 ```bash
 $ QMAMBA_INIT_CHANNEL=file:///home/neal/conda-clone/channel ~/qx/bin/q
@@ -242,7 +250,7 @@ Note that all the required packages were installed from the cloned channel.
 
 ## Understanding the `clone.sh` script in more detail
 
-If you want to understand how [clone.sh](../conda-clone/clone.sh) works (for example if you want to customise it) please see the accompanying [README.md](../conda-clone/README.md) document which explains:
+If you want to understand how [clone.sh](https://github.com/KxSystems/qmamba/blob/main/conda-clone/clone.sh) works (for example if you want to customise it) please see the accompanying [README.md](https://github.com/KxSystems/qmamba/blob/main/conda-clone/README.md) document which explains:
 
 1. The objective and problems it needs to solve
 2. The approach taken to address these problems

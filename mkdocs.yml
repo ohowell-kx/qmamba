@@ -1,0 +1,18 @@
+# Navigation for the docs/ folder. Used by mkdocs-multirepo-plugin when a site
+# imports this repo with !import, and by a standalone preview of the docs.
+# Order follows the reader's path: what it is, get it running, do tasks,
+# look things up, then fix problems.
+site_name: qmamba
+docs_dir: docs
+nav:
+  - Overview: overview.md
+  - Concepts: concepts.md
+  - Getting started: getting-started.md
+  - Common usage patterns: common-usage-patterns.md
+  - Configuration options: configuration-options.md
+  - Use in an airgapped environment: use-in-airgapped-environment.md
+  - Micromamba: micromamba.md
+  - Mamba and conda: mamba-and-conda.md
+  - Function reference: reference.md
+  - Troubleshooting: troubleshooting.md
+  - Learning more: learning-more.md

@@ -1,3 +1,11 @@
+---
+title: Learning more about qmamba
+description: Where to find the qmamba API details, usage guidance, and related documentation
+last_updated: December 2026
+author: KX Systems, Inc., a subsidiary of KX Software Limited
+keywords: [KDB-X, kdbx, kdb-x, qmamba, package manager, learning, API]
+---
+
 # Learning more
 
 
@@ -32,7 +40,7 @@ To start with you can focus on the most frequently used operations such as:
 
 For APIs such as [search](./reference.md#search) and [install](./reference.md#install), qmamba requires that all channels be explicitly specified using the `` `CHANNEL `` option.
 
-This is to help prevent the accidental use of the [Anaconda defaults channels](./troubleshooting.md#warning--libmamba-repoanacondacom-a-commercial-channel-hosted-by-anacondacom-is-used).
+This is to help prevent the accidental use of the [Anaconda defaults channels](./troubleshooting.md#warning-libmamba-repoanacondacom-a-commercial-channel-hosted-by-anacondacom-is-used).
 
 Currently, two channels are applicable when installing kdb-x modules:
 
@@ -104,7 +112,7 @@ These are fully interoperable with qmamba, any such client can be used to manage
 
 That's the main topics covered.
 
-If you're looking for more fine grained control over a qmamba operation remember to use the [help facility](introduction.md#getting-help-with-the-apis) for that API to check if there is an option which may be applicable.
+If you're looking for more fine grained control over a qmamba operation remember to use the [help facility](overview.md#getting-help-with-the-apis) for that API to check if there is an option which may be applicable.
 
 Similarly the [function reference](reference.md) covers all operations, not just the frequently used ones.
 
@@ -113,6 +121,6 @@ Further information is also available on a number of topics:
 1. [Configuration options](configuration-options.md) which can be used to change some of the defaults which qmamba uses
 2. [Common usage patterns](common-usage-patterns.md) such as cloning an environment
 3. [Use in airgapped environment](use-in-airgapped-environment.md) including how to create a local conda channel with cloned packages
-4. [Mamba and Conda](docs/mamba-and-conda.md) provides more detailed information on these, and how they are used by qmamba
+4. [Mamba and Conda](mamba-and-conda.md) provides more detailed information on these, and how they are used by qmamba
 
 If you encounter an unexpected issue then you should consult the [troubleshooting guide](./troubleshooting.md) for suggestions on how to identify the cause and possible remedies.

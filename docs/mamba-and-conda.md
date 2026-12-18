@@ -1,3 +1,11 @@
+---
+title: Mamba and conda in qmamba
+description: How qmamba uses mamba and conda to install KDB-X modules and their dependencies
+last_updated: December 2026
+author: KX Systems, Inc., a subsidiary of KX Software Limited
+keywords: [KDB-X, kdbx, kdb-x, qmamba, package manager, mamba, conda]
+---
+
 # Mamba and conda
 
 

@@ -1,3 +1,11 @@
+---
+title: Micromamba with KDB-X modules
+description: Install KDB-X modules with the micromamba CLI as an alternative to qmamba
+last_updated: December 2026
+author: KX Systems, Inc., a subsidiary of KX Software Limited
+keywords: [KDB-X, kdbx, kdb-x, qmamba, package manager, micromamba]
+---
+
 # Micromamba
 
 `qmamba` offers functionality to install kdb-x modules from a q prompt. 
@@ -21,7 +29,7 @@ Install the kdb-x module from the package server.
 micromamba install -c kx -c conda-forge -c nodefaults q-kx-printf
 ```
 
-:warning: Be sure to include `nodefaults` in the channels list to prevent use of the [Anaconda defaults channels](./troubleshooting.md#warning--libmamba-repoanacondacom-a-commercial-channel-hosted-by-anacondacom-is-used)
+:warning: Be sure to include `nodefaults` in the channels list to prevent use of the [Anaconda defaults channels](./troubleshooting.md#warning-libmamba-repoanacondacom-a-commercial-channel-hosted-by-anacondacom-is-used)
 
 List of packages installed
 
@@ -35,7 +43,7 @@ Search for available kdb-x modules and list their dependencies.  All kdb-x modul
 $ micromamba search -c kx q-kx* -c conda-forge -c nodefaults --recursive
 ```
 
-:warning: Be sure to include `nodefaults` in the channels list to prevent use of the [Anaconda defaults channels](./troubleshooting.md#warning--libmamba-repoanacondacom-a-commercial-channel-hosted-by-anacondacom-is-used)
+:warning: Be sure to include `nodefaults` in the channels list to prevent use of the [Anaconda defaults channels](./troubleshooting.md#warning-libmamba-repoanacondacom-a-commercial-channel-hosted-by-anacondacom-is-used)
 
 ### Use
 

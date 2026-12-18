@@ -56,7 +56,7 @@ It is recommended that qmamba is installed using one of the release packages.
 
 The complete set of documentation is split over over several pages for ease of readability.  Users new to qmamba should read them in order.
 
-* [Introduction](docs/introduction.md) to qmamba
+* [Introduction](docs/overview.md) to qmamba
 * Basic [concepts](docs/concepts.md) such as packages, channels and environments
 * [Getting started](docs/getting-started.md) with a tour of the basic functionality
 * [Learning more](docs/learning-more.md)  about qmamba and how to use it

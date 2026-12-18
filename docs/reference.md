@@ -1,3 +1,11 @@
+---
+title: qmamba function reference
+description: Reference for the qmamba APIs: calling syntax, shortcuts, and an example for each function
+last_updated: December 2026
+author: KX Systems, Inc., a subsidiary of KX Software Limited
+keywords: [KDB-X, kdbx, kdb-x, qmamba, package manager, reference, API]
+---
+
 # Function reference
 
 The list of qmamba APIs is:

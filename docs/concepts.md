@@ -1,3 +1,11 @@
+---
+title: Concepts in qmamba
+description: Packages, channels, prefixes, environments, and the root and base environments that qmamba uses
+last_updated: December 2026
+author: KX Systems, Inc., a subsidiary of KX Software Limited
+keywords: [KDB-X, kdbx, kdb-x, qmamba, package manager, concepts, channels, environments]
+---
+
 # Concepts
 
 Adapted from the [Mamba documentation](https://mamba.readthedocs.io/en/latest/user_guide/concepts.html).
